@@ -27,7 +27,7 @@ module.exports = {
   },
 
   plugins: [
-    new HtmlWebpackPlugin({template: 'src/assets/index.html'}),
+    new HtmlWebpackPlugin({template: 'index.html'}),
     new Webpack.EnvironmentPlugin({
       'NEO4J_URI': 'neo4j+s://demo.neo4jlabs.com',
       'NEO4J_DATABASE': 'movies',
